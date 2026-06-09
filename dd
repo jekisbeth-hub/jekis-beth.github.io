@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jekis Beth | Professional Profile</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+        
+        :root {
+            --primary: #2563eb;
+            --accent: #3b82f6;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        
+        header {
+            text-align: center;
+            padding: 3rem 1rem 2rem;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+        }
+        
+        .name {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: #1e2937;
+            margin-bottom: 0.5rem;
+        }
+        
+        .title {
+            font-size: 1.35rem;
+            color: #475569;
+            margin-bottom: 1rem;
+        }
+        
+        .section {
+            background: white;
+            margin-bottom: 2rem;
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        
+        .section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.8rem;
+            color: #1e2937;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section h2:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--accent));
+            border-radius: 2px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            transition: all 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+        }
+        
+        .card-image {
+            height: 180px;
+            background: linear-gradient(45deg, #3b82f6, #60a5fa);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            position: relative;
+        }
+        
+        .card-content {
+            padding: 1.5rem;
+        }
+        
+        .achievements li {
+            padding: 0.65rem 0;
+            border-bottom: 1px solid #f1f5f9;
+            position: relative;
+            padding-left: 1.8rem;
+        }
+        
+        .achievements li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #22c55e;
+            font-weight: bold;
+        }
+        
+        .skills-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 1rem;
+        }
+        
+        .skill {
+            background: #eff6ff;
+            color: #1e40af;
+            padding: 0.4rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="name">Jekis Beth</h1>
+            <p class="title">Data Annotation Specialist & AI Training Professional</p>
+            <p style="max-width: 600px; margin: 0 auto 1.5rem; color: #64748b;">
+                28 years old • Montreal, Quebec, Canada
+            </p>
+            <p style="color: #334155;">
+                <strong>beth.jekis@email.com</strong> | (514) 555-0123
+            </p>
+        </header>
+
+        <div class="section">
+            <h2>Professional Summary</h2>
+            <p style="font-size: 1.1rem; color: #334155;">
+                Passionate and detail-oriented professional with 6+ years of experience in data annotation, content evaluation, customer success, and project coordination. 
+                Bilingual (English & French) and highly adaptable to AI and technology-driven environments.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Experience & Achievements</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-image">📊</div>
+                    <div class="card-content">
+                        <h3>Content Specialist & Data Annotator</h3>
+                        <p><strong>Freelance • 2023 – Present</strong></p>
+                        <ul class="achievements">
+                            <li>Evaluated AI-generated content with 98%+ accuracy</li>
+                            <li>Provided detailed feedback to improve AI models</li>
+                            <li>Collaborated with international teams</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-image">🤝</div>
+                    <div class="card-content">
+                        <h3>Customer Success Coordinator</h3>
+                        <p><strong>Tech Solutions Inc. • 2021 – 2023</strong></p>
+                        <ul class="achievements">
+                            <li>Managed 100+ enterprise clients</li>
+                            <li>Increased customer satisfaction by 25%</li>
+                            <li>Developed training materials</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-image">📋</div>
+                    <div class="card-content">
+                        <h3>Project & Administrative Assistant</h3>
+                        <p><strong>Quebec Education Network • 2019 – 2021</strong></p>
+                        <ul class="achievements">
+                            <li>Coordinated multiple cross-functional projects</li>
+                            <li>Prepared bilingual documentation</li>
+                            <li>Maintained high-accuracy data systems</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Key Skills</h2>
+            <div class="skills-tags">
+                <span class="skill">AI Content Evaluation</span>
+                <span class="skill">Data Annotation</span>
+                <span class="skill">Quality Assurance</span>
+                <span class="skill">Technical Writing</span>
+                <span class="skill">Bilingual (EN/FR)</span>
+                <span class="skill">Project Management</span>
+                <span class="skill">Critical Analysis</span>
+                <span class="skill">Research</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <div class="card">
+                <div class="card-image">🎓</div>
+                <div class="card-content">
+                    <h3>Bachelor of Arts in Communications</h3>
+                    <p><strong>Concordia University, Montreal</strong></p>
+                    <p>Graduated: 2018</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
